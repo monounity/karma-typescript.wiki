@@ -24,4 +24,8 @@ Contributions are most welcome and will be accepted if the guidelines in this do
 
 * Run all integrations tests in `integration-tests` using `npm test` or `npm run dev`.
 
+* Make changes to any file and make sure it gets picked up by Karma and the compiler.
+
+* Introduce a syntactic error in a file and check that the compiler produces a diagnostic.
+
 * Make sure new coverage html files has been created for both the example project and the integration tests and that they contain all the expected tests with remapped coverage.
