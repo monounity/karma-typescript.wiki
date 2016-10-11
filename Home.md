@@ -6,9 +6,9 @@
   * Jsx/React support
   * Angular2 support
   * Custom browser module loader (not depending on karma-commonjs anymore)
+  * Compile on Karma startup, incremental compile on change with diagnostics
 
 * **In progress**
-  * Compile on Karma startup, incremental compile on change with full type checking
   * Automatic loading of modules from node_modules (works, but needs optimizing)
 
 * **In the pipe**
