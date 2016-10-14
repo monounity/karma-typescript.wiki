@@ -5,10 +5,10 @@
 * **Done**
   * Jsx/React support
   * Angular2 support
-  * Custom browser module loader (not depending on karma-commonjs anymore)
   * Compile on Karma startup, incremental compile on change with diagnostics
   * Automatic loading of modules from node_modules
   * Logic for importing css|less|sass with modules loader
+  * Custom browser module loader (not depending on karma-commonjs anymore)
 
 * **In progress**
   * Optimized ast walker
