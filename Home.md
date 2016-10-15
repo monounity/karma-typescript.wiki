@@ -9,13 +9,14 @@
   * Automatic loading of modules from node_modules
   * Logic for importing css|less|sass with modules loader
   * Custom browser module loader (not depending on karma-commonjs anymore)
+  * Optimized ast walker
 
 * **In progress**
-  * Optimized ast walker
+
+  * Use local project tsconfig
 
 * **In the pipe**
 
-  * Use local project tsconfig
   * Support for Typescript 2.0 types
   * Automatic loading from node_modules/@types
   * Compiler options in karma.conf.js
