@@ -25,5 +25,5 @@
 
 ## 2.2
 
-* Upgrade to remap-istanbul 0.6.5 when released (as a dependency, not bundled)
+* Upgrade to remap-istanbul 0.7.0^ (as a dependency, not bundled)
 * Convert karma-typescript sourcecode to Typescript
