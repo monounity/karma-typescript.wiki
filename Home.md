@@ -10,18 +10,18 @@
   * Logic for importing css|less|sass with modules loader
   * Custom browser module loader (not depending on karma-commonjs anymore)
   * Optimized ast walker
+  * Target ES6 supported by the new module loader (with user supplied polyfills and typings)
 
 * **In progress**
 
   * Use local project tsconfig
+  * Support for Typescript 2.0 types
+  * Automatic loading from node_modules/@types
 
 * **In the pipe**
 
-  * Support for Typescript 2.0 types
-  * Automatic loading from node_modules/@types
   * Compiler options in karma.conf.js
   * Browserify support
-  * Target ES6
 
 ## 2.2
 
