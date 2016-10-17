@@ -3,6 +3,7 @@
 ## 2.1
 
 * **Done**
+
   * Jsx/React support
   * Angular2 support
   * Compile on Karma startup, incremental compile on change with diagnostics
@@ -11,16 +12,17 @@
   * Custom browser module loader (not depending on karma-commonjs anymore)
   * Optimized ast walker
   * Target ES6 supported by the new module loader (with user supplied polyfills and typings)
-
-* **In progress**
-
+  * Compiler options in karma.conf.js
   * Use local project tsconfig
   * Support for Typescript 2.0 types
   * Automatic loading from node_modules/@types
 
+* **In progress**
+
+  * Integration tests for Typescript 2+
+
 * **In the pipe**
 
-  * Compiler options in karma.conf.js
   * Browserify support
 
 ## 2.2
