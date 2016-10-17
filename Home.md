@@ -1,6 +1,6 @@
 # Roadmap
 
-## 2.1
+## 2.1 
 
 * **Done**
 
@@ -27,5 +27,7 @@
 
 ## 2.2
 
-* Upgrade to remap-istanbul 0.7.0^ (as a dependency, not bundled)
-* Convert karma-typescript sourcecode to Typescript
+* **In the pipe**
+
+  * Upgrade to remap-istanbul 0.7.0^ (as a dependency, not bundled)
+  * Convert karma-typescript sourcecode to Typescript
