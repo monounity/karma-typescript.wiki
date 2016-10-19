@@ -28,6 +28,7 @@ https://github.com/monounity/karma-typescript/tree/2.1
 * **In the pipe**
 
   * Browserify support
+  * Documentation
 
 ## 2.2
 
