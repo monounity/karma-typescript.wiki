@@ -1,6 +1,8 @@
 # Roadmap
 
-## 2.1 
+## 2.1
+
+https://github.com/monounity/karma-typescript/tree/2.1
 
 * **Done**
 
@@ -16,10 +18,12 @@
   * Use local project tsconfig
   * Support for Typescript 2.0 types
   * Automatic loading from node_modules/@types
+  * Integration tests for Typescript 2+
 
 * **In progress**
 
-  * Integration tests for Typescript 2+
+  * Fallback logic for karma configuration containing karma-commonjs
+  * Fallback logic if other module format than commonjs is specified
 
 * **In the pipe**
 
