@@ -19,11 +19,11 @@ https://github.com/monounity/karma-typescript/tree/2.1
   * Support for Typescript 2.0 types
   * Automatic loading from node_modules/@types
   * Integration tests for Typescript 2+
+  * Fallback logic if other module format than commonjs is specified
 
 * **In progress**
 
   * Fallback logic for karma configuration containing karma-commonjs
-  * Fallback logic if other module format than commonjs is specified
 
 * **In the pipe**
 
