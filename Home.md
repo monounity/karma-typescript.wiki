@@ -12,7 +12,7 @@ https://github.com/monounity/karma-typescript/tree/2.1
   * Automatic loading of modules from node_modules
   * Logic for importing css|less|sass with modules loader
   * Custom browser module loader (not depending on karma-commonjs anymore)
-  * Optimized ast walker
+  * ~~Optimized ast walker~~ Replaced with `detective` by substack
   * Target ES6 supported by the new module loader (with user supplied polyfills and typings)
   * Compiler options in karma.conf.js
   * Use local project tsconfig
