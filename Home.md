@@ -21,12 +21,9 @@ https://github.com/monounity/karma-typescript/tree/2.1
   * Integration tests for Typescript 2+
   * Fallback logic if other module format than commonjs is specified
   * Fallback logic for karma configuration containing karma-commonjs
+  * ~~Browserify support~~ Didn't scale, still using the custom commonjs loader, now with bits and pieces from the Browserify tool chain
 
 * **In progress**
-
-  * Browserify support
-
-* **In the pipe**
 
   * Documentation
 
