@@ -8,8 +8,6 @@
 
 ## 2.1
 
-https://github.com/monounity/karma-typescript/tree/2.1
-
 * **Done**
 
   * Jsx/React support
