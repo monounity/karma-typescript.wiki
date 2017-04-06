@@ -1,8 +1,8 @@
 # Roadmap
 
-## 2.1.8
+## 3.0.0
 
-* **In the pipe**
+* **Done**
 
   * Convert karma-typescript sourcecode to Typescript
   * Support for transforms
