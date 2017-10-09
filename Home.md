@@ -1,5 +1,11 @@
 # Roadmap
 
+## 4.0.0
+
+* **In the pipeline:**
+
+   * Switch from `istanbul` to `nyc`
+
 ## 3.0.0
 
 * **Done**
