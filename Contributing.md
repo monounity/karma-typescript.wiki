@@ -29,4 +29,4 @@ The build servers run every time someone pushes to the repository and if anythin
 
 A pull request that breaks the build won't get merged until it's been fixed.
 
-:rocket: Happy contributing :rocket:
+Happy contributing :relaxed: :rocket:
