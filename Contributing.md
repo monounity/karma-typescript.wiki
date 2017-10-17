@@ -1,16 +1,16 @@
 ## Developing
 When developing, the easiest way is keep two command line tabs or windows open:
-- One that runs `npm run build:watch`, which watches for changes and builds the karma-typescript source code.
+- One that runs `npm run build:watch` from the root of the repository, which watches for changes and builds the karma-typescript source code.
 - One where `npm run dev` is run manually as needed in the root of one of the example projects or one of the integration test suites.
 
 ## Code quality
-To make sure the source code is consistently formatted and follows the same coding style everywhere, this project uses `tslint` which can be run on command line or as a plugin in lots of editors. It also has an "autoFixOnSave" feature which fixes formatting errors and even syntax errors automatically when saving.
+To make sure the source code is consistently formatted and follows the same coding style everywhere, this project uses `tslint` which can be run on the command line or as a plugin in lots of editors. It also has an `autoFixOnSave` feature which fixes formatting errors and even syntax errors automatically when saving.
 
 ## Pull requests
 
 ### Development
 Keep it small, try to only fix one issue or add one feature within the pull request.
-If possible, document bugs with a unit test or an integration test that breaks without the bug fix.
+If possible, document bugs with a unit test or an integration test that fails without the bug fix.
 
 ### Target branch
 When creating the request, use the `next` branch as the target.
