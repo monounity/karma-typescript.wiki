@@ -13,7 +13,7 @@ Keep it small, try to only fix one issue or add one feature within the pull requ
 If possible, document bugs with a unit test or an integration test that fails without the bug fix.
 
 ### Target branch
-When creating the request, use the `next` branch as the target.
+When creating the request, use the `master` branch as the target.
 
 ## Pushing to the repository
 Before pushing, make sure that:
