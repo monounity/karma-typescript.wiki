@@ -1,7 +1,5 @@
 ## Developing
-When developing, the easiest way is keep two command line tabs or windows open:
-- One that runs `npm run build:watch` from the root of the repository, which watches for changes and builds the karma-typescript source code.
-- One where `npm run dev` is run manually as needed in the root of one of the example projects or one of the integration test suites.
+Choose a sub project to work on, an example project or an integration test project. Each sub project has a development script, `npm run dev`, which builds the `karma-typescript` source code before running the tests.
 
 ## Code quality
 To make sure the source code is consistently formatted and follows the same coding style everywhere, this project uses `tslint` which can be run on the command line or as a plugin in lots of editors. It also has an `autoFixOnSave` feature which fixes formatting errors and even syntax errors automatically when saving.
@@ -16,7 +14,7 @@ If possible, document bugs with a unit test or an integration test that fails wi
 When creating the request, use the `master` branch as the target.
 
 ## Pushing to the repository
-Before pushing, run `npm run ci` and `npm test` to make sure that:
+Before pushing, run `npm run ci` to make sure that:
 - The source code compiles without warnings or errors.
 - The source code passes the linter.
 - The unit tests pass.
@@ -24,11 +22,11 @@ Before pushing, run `npm run ci` and `npm test` to make sure that:
 
 ## Build servers
 - The project has two build servers, [Travis CI](https://travis-ci.org/monounity/karma-typescript) (unix) and [AppVeyor](https://ci.appveyor.com/project/monounity/karma-typescript) (windows).
-Both build servers install the example projects and the integration test projects and then run:
-  - `npm run lint` (runs `tslint` on the source code)
-  - `npm run build:ci` (builds the karma-typescript source code)
-  - `npm run test:unit` (runs the unit tests)
-  - `npm test` (runs the example projects and the integration test projects)
+Both build servers install the example projects and the integration test projects and then:
+  - lint the source code
+  - build the source code
+  - run the unit tests
+  - run the example projects and the integration test projects
 
 The build servers run every time someone pushes to the repository and if anything breaks, the latest commit is flagged as broken with a red X.
 
