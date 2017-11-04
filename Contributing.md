@@ -16,11 +16,11 @@ If possible, document bugs with a unit test or an integration test that fails wi
 When creating the request, use the `master` branch as the target.
 
 ## Pushing to the repository
-Before pushing, make sure that:
+Before pushing, run `npm run ci` and `npm test` to make sure that:
 - The source code compiles without warnings or errors.
-- The source code passes the linter (`npm run lint`).
-- The unit tests pass (`npm run test:unit`).
-- The integration tests pass (`npm test`).
+- The source code passes the linter.
+- The unit tests pass.
+- The integration tests pass.
 
 ## Build servers
 - The project has two build servers, [Travis CI](https://travis-ci.org/monounity/karma-typescript) (unix) and [AppVeyor](https://ci.appveyor.com/project/monounity/karma-typescript) (windows).
