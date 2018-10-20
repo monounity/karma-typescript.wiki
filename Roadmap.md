@@ -1,10 +1,17 @@
 # Roadmap
 
-## 4.0.0
+## 5.0.0
 
 * **In the pipeline:**
 
    * Switch from `istanbul` to `nyc`
+
+## 4.0.0
+
+* **In the pipeline:**
+
+   * Major ci/development workflow overhaul
+   * Smaller release package
 
 ## 3.0.0
 
