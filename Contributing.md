@@ -1,9 +1,26 @@
-## Developing
-Choose a sub project to work on, an example project or an integration test project. Each sub project has a development script, `npm run dev`, which builds the `karma-typescript` source code before running the tests.
+## Installation
 
-To install all example and integration projects, run `./ci/install.sh` or `.\ci\install.bat` from the root of the project.
+```bash
+cd karma-typescript
+npm run setup
+```
+
+This will install all `npm` packages for `karma-typescript`, all the example projects and all the integration test projects.
+
+## Developing
+
+The example projects and integration test projects have development scripts in `karma-typescript/package.json` that will build/install `karma-typescript` itself, and run the tests:
+
+- `npm run dev:examples:angular2`
+- `npm run dev:examples:angularjs`
+- `npm run dev:examples:mocha`
+- `npm run dev:examples:typescript-1.6.2`
+- `npm run dev:examples:typescript-latest`
+- `npm run dev:tests:integration-1.8.10`
+- `npm run dev:tests:integration-latest`
 
 ## Code quality
+
 To make sure the source code is consistently formatted and follows the same coding style everywhere, this project uses `tslint` which can be run on the command line or as a plugin in lots of editors. It also has an `autoFixOnSave` feature which fixes formatting errors and even syntax errors automatically when saving.
 
 ## Pull requests
@@ -20,6 +37,7 @@ Before pushing, run `npm run ci` to make sure that:
 - The source code compiles without warnings or errors.
 - The source code passes the linter.
 - The unit tests pass.
+- The example projects pass
 - The integration tests pass.
 
 ## Build servers
