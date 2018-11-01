@@ -33,10 +33,18 @@ If possible, document bugs with a unit test or an integration test that fails wi
 When creating the request, use the `master` branch as the target.
 
 ## Pushing to the repository
-Before pushing, run `npm run ci` to make sure that:
+Before pushing, run:
+
+```bash
+npm run setup
+npm run ci
+```
+
+to make sure that:
 - The source code compiles without warnings or errors.
 - The source code passes the linter.
 - The unit tests pass.
+- All example projects and integration test projects runs the latest `karma-typescript` build
 - The example projects pass
 - The integration tests pass.
 
