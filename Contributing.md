@@ -1,3 +1,15 @@
+## Overview
+
+This project is maintained as a [Lerna](https://lernajs.io/) monorepo and consists of the following packages, which are published on `npm`:
+
+- [karma-typescript](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript)
+- [karma-typescript-angular2-transform](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript-angular2-transform)
+- [karma-typescript-cssmodules-transform](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript-cssmodules-transform)
+- [karma-typescript-es6-transform](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript-es6-transform)
+- [karma-typescript-postcss-transform](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript-postcss-transform)
+
+The source repository also contains [example projects](https://github.com/monounity/karma-typescript/tree/master/examples) and [integration test projects](https://github.com/monounity/karma-typescript/tree/master/tests) (not published on `npm`) and all of the integration projects and a couple of the example projects are run as a part of the build/test process on the CI servers.
+
 ## Installation
 
 ```bash
@@ -5,19 +17,13 @@ cd karma-typescript
 npm run setup
 ```
 
-This will install all `npm` packages for `karma-typescript`, all the example projects and all the integration test projects.
-
 ## Developing
 
-The example projects and integration test projects have development scripts in `karma-typescript/package.json` that will build/install `karma-typescript` itself, and run the tests:
+```bash
+npm run ci
+```
 
-- `npm run dev:examples:angular2`
-- `npm run dev:examples:angularjs`
-- `npm run dev:examples:mocha`
-- `npm run dev:examples:typescript-1.6.2`
-- `npm run dev:examples:typescript-latest`
-- `npm run dev:tests:integration-1.8.10`
-- `npm run dev:tests:integration-latest`
+This will lint, build and run all tests.
 
 ## Code quality
 
@@ -44,13 +50,13 @@ to make sure that:
 - The source code compiles without warnings or errors.
 - The source code passes the linter.
 - The unit tests pass.
-- All example projects and integration test projects run the latest `karma-typescript` build
+- The example projects and integration test projects run the latest `karma-typescript` build
 - The example projects pass
 - The integration tests pass.
 
 ## Build servers
 - The project has two build servers, [Travis CI](https://travis-ci.org/monounity/karma-typescript) (unix) and [AppVeyor](https://ci.appveyor.com/project/monounity/karma-typescript) (windows).
-Both build servers install the example projects and the integration test projects and then:
+Both build servers will:
   - lint the source code
   - build the source code
   - run the unit tests
