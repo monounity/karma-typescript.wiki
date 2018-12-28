@@ -11,6 +11,7 @@
 * **Done**
 
    * Major ci/development workflow overhaul
+   * Monorepo
    * Smaller release package
 
 ## 3.0.0
