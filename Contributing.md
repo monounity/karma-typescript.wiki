@@ -55,7 +55,7 @@ to make sure that:
 - The integration tests pass.
 
 ## Build servers
-- The project has two build servers, [Travis CI](https://travis-ci.org/monounity/karma-typescript) (unix) and [AppVeyor](https://ci.appveyor.com/project/monounity/karma-typescript) (windows).
+The project has two build servers, [Travis CI](https://travis-ci.org/monounity/karma-typescript) (unix) and [AppVeyor](https://ci.appveyor.com/project/monounity/karma-typescript) (windows).
 Both build servers will:
   - lint the source code
   - build the source code
