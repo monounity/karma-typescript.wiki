@@ -1,6 +1,6 @@
 ## Overview
 
-This project is maintained as a [Lerna](https://lernajs.io/) monorepo and consists of the following packages, which are published on `npm`:
+This project is maintained as a [Lerna](https://lerna.js.org/) monorepo and consists of the following packages, which are published on `npm`:
 
 - [karma-typescript](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript)
 - [karma-typescript-angular2-transform](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript-angular2-transform)
