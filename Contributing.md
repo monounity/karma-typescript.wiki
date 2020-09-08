@@ -34,6 +34,7 @@ To make sure the source code is consistently formatted and that it follows the s
 ### Development
 Keep it small, try to only fix one issue or add one feature within the pull request.
 If possible, document bugs with a unit test that fails without the bug fix.
+Please don't bump version numbers!
 
 ### Target branch
 When creating the request, use the `master` branch as the target.
