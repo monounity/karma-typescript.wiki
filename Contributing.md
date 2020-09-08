@@ -8,7 +8,7 @@ This project is maintained as a [Lerna](https://lerna.js.org/) monorepo and cons
 - [karma-typescript-es6-transform](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript-es6-transform)
 - [karma-typescript-postcss-transform](https://github.com/monounity/karma-typescript/tree/master/packages/karma-typescript-postcss-transform)
 
-The source repository also contains [example projects](https://github.com/monounity/karma-typescript/tree/master/examples) (not published on `npm`) and some of the example projects are run as a part of the build/test process on the CI servers.
+The source repository also contains [example projects](https://github.com/monounity/karma-typescript/tree/master/examples) (not published on `npm`) and some of the example projects and the [integration tests](https://github.com/monounity/karma-typescript/tree/master/tests/integration-latest) are run as a part of the build/test process on the CI servers.
 
 ## Installation
 
@@ -25,13 +25,15 @@ npm run ci
 
 This will lint, build and run all tests.
 
+For developing the `karma-typescript` bundler, please see the [integration tests](https://github.com/monounity/karma-typescript/tree/master/tests/integration-latest).
+
 ## Code quality
 
 To make sure the source code is consistently formatted and that it follows the same coding style everywhere, this project uses `tslint` which can be run on the command line or as a plugin in lots of editors. It also has an `autoFixOnSave` feature which fixes formatting errors and syntax errors automatically when saving.
 
 ## Pull requests
 
-### Development
+### Development etiquette
 Keep it small, try to only fix one issue or add one feature within the pull request.
 If possible, document bugs with a unit test that fails without the bug fix.
 Please don't bump version numbers!
