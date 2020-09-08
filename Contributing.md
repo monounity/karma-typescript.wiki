@@ -29,14 +29,14 @@ For developing the `karma-typescript` bundler, please see the [integration tests
 
 ## Code quality
 
-To make sure the source code is consistently formatted and that it follows the same coding style everywhere, this project uses `tslint` which can be run on the command line or as a plugin in lots of editors. It also has an `autoFixOnSave` feature which fixes formatting errors and syntax errors automatically when saving.
+To make sure the source code is consistently formatted and that it follows the same coding style everywhere, this project uses [ESLint](https://eslint.org/) which can be run on the command line or as a plugin in lots of editors. It also has an `autoFixOnSave` feature which fixes formatting errors and syntax errors automatically when saving.
 
 ## Pull requests
 
 ### Development etiquette
-Keep it small, try to only fix one issue or add one feature within the pull request.
-If possible, document bugs with a unit test that fails without the bug fix.
-Please don't bump version numbers!
+- Keep it small, try to only fix one issue or add one feature within the pull request.
+- If possible, document bugs with a unit test that fails without the bug fix.
+- Please don't bump version numbers!
 
 ### Target branch
 When creating the request, use the `master` branch as the target.
